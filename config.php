@@ -1,9 +1,9 @@
 <?php
 // config.php - Database and App Configuration
 
-define('DB_HOST', 'localhost');
-define('DB_USER', 'root');          // Change to your DB username
-define('DB_PASS', '');              // Change to your DB password
+define('DB_HOST', 'db.fr-pari1.bengt.wasmernet.com');
+define('DB_USER', '8c30c8b37da6800047c75d46f6a5');          // Change to your DB username
+define('DB_PASS', '069c8c30-c8b3-7e7b-8000-6ab28a5b0d2b');              // Change to your DB password
 define('DB_NAME', 'ipl_predictor');
 
 define('APP_NAME', 'IPL Predictor');
